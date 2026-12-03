@@ -5,6 +5,13 @@ class Odood < Formula
   sha256 "3a89c889b318fa52aa85132d7ed4f9bc93cad10010882df1c56319bc4219e370"
   license "MPL-2.0"
 
+  bottle do
+    root_url "https://github.com/katyukha/homebrew-odood/releases/download/odood-0.7.2"
+    sha256               arm64_tahoe:   "cbcb2398783c4cd7e0a992e77d0f020ff61b9e74e735acc80b6519f98e6d6d07"
+    sha256               arm64_sequoia: "9b0dc66cfc602f6325311edd33197083f39dd66aafbf5b21fa695daf43e1a92c"
+    sha256 cellar: :any, x86_64_linux:  "590da6a4519de0866d85adb6ca26cbf1492fc0b0308192d19962e4b2b64d2560"
+  end
+
   depends_on "dub" => :build
   depends_on "ldc" => :build
   depends_on "libpq"
